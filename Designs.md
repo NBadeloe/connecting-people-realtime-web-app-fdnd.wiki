@@ -2,8 +2,8 @@
 
 ## Papieren designs Nandita:
 
-## Digital designs Nandita
+## Digital designs Nandita:
 
-## Papieren designs Shauri
+## Papieren designs Shauri:
 
-## Digital designs Shauri
+## Digital designs Shauri:

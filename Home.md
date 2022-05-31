@@ -1,0 +1,4 @@
+Welcome to the connecting-people-realtime-web-app-fdnd wiki!
+* [🔎 Development Life Cycle](https://github.com/SCNMC/performance-matters-serverside-optimization/wiki/DLC)
+* [✏️ Code conventies](https://github.com/SCNMC/performance-matters-serverside-optimization/wiki/Results-optimization)
+* [📖 Designs](https://github.com/SCNMC/keep-users-in-control-chippr.dev/wiki/Debriefing)

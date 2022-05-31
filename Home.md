@@ -1,5 +1,5 @@
 Welcome to the connecting-people-realtime-web-app-fdnd wiki!
-* [🔁 Development Life Cycle](https://github.com/NBadeloe/connecting-people-realtime-web-app-fdnd/wiki/Designs)
+* [🔁 Development Life Cycle](https://github.com/NBadeloe/connecting-people-realtime-web-app-fdnd/wiki/DLC)
 * [📋 Code conventies](https://github.com/NBadeloe/connecting-people-realtime-web-app-fdnd/wiki/Code-conventies)
 * [🎨 Designs](https://github.com/NBadeloe/connecting-people-realtime-web-app-fdnd/wiki/Designs)
 

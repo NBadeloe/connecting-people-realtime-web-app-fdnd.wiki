@@ -20,10 +20,10 @@ Must have:
 
 Could have:
 
--likes
--comments
--kleur veranderen
--resize
+- likes
+- comments
+- kleur veranderen
+- resize
 
 Wont have:
 

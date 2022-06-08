@@ -42,7 +42,8 @@ https://github.com/NBadeloe/connecting-people-realtime-web-app-fdnd/wiki/Designs
 
 ## ⚒️ Bouwen 
 
-Wij zijn begonnen door een setup te maken voor een node project. Wij hebben gebruik gemaakt van Ejs, Express en Socket.io. Dit hebben 
+Wij zijn begonnen door een setup te maken voor een node project. Wij hebben gebruik gemaakt van Ejs, Express en Socket.io. Om goed samen te kunnen werken hebben wij een github projectboard opgezet met taken die gedaan moeten worden voor dit project. Dit hebben wij onderling besproken en assigned naar de desbetreffende. 
+Vervolgens ben ik begonnen met het bouwen van de frontend gebasseerd 
 
  
 

@@ -8,22 +8,22 @@ Om goed te weten wat er nodig is en wat niet hebben wij de methode MOSCOW gebrui
 moscow
 
 Must have:
-- berichten in post-it vorm
-- design in fdnd stijl
-- cacheing????
+- Berichten in post-it vorm
+- Design in fdnd stijl
+- 
 
  Should have:
 
-- extra chat
-- slepen
-- delete
+- Extra chat
+- Slepen
+- Delete post it
 
 Could have:
 
-- likes
-- comments
-- kleur veranderen
-- resize
+- Likes
+- Comments
+- Kleur veranderen
+- Resize
 
 Wont have:
 
@@ -31,13 +31,18 @@ Wont have:
 
 ## ✏️ Ontwerpen
 
+Wij hebben individueel schetsen gemaakt. Wij zijn begonnen met het maken van digitale schetsen in figma. Wij hebben allebei onze variaties gemaakt qua design. Dit hebben wij aan elkaar laten zien en hierop ook feedback op gegeven. Doormiddel van de styleguide te volgen hebben wij gekeken welke combinaties mogelijk waren en welke niet. Wel hebben wij onze eigen draai gegeven aan het design van FDND doormiddel van andere combinaties te proberen en bijvoorbeeld gradients te gebruiken. Hierdoor kwamen op leuke concepten die verder uitgewerkt kunnen worden. 
 
+### Digitale ontwerpen:
+
+https://github.com/NBadeloe/connecting-people-realtime-web-app-fdnd/wiki/Designs
 
 
 
 
 ## ⚒️ Bouwen 
 
+Wij zijn begonnen door een setup te maken voor een node project. Wij hebben gebruik gemaakt van Ejs, Express en Socket.io. Dit hebben 
 
  
 

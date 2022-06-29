@@ -1,1 +1,1 @@
-#### Made by [Shauri Maigua](https://github.com/SCNMC)
+#### Made by [Shauri Maigua](https://github.com/SCNMC) & [Nandita Badeloe](https://github.com/NBadeloe)

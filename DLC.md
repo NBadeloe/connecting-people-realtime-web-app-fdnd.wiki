@@ -30,7 +30,7 @@ Wont have:
 
 ## ✏️ Ontwerpen
 
-Wij hebben individueel schetsen gemaakt. Wij zijn begonnen met het maken van digitale schetsen in figma. Wij hebben allebei onze variaties gemaakt qua design. Dit hebben wij aan elkaar laten zien en hierop ook feedback op gegeven. Doormiddel van de styleguide te volgen hebben wij gekeken welke combinaties mogelijk waren en welke niet. Wel hebben wij onze eigen draai gegeven aan het design van FDND doormiddel van andere combinaties te proberen en bijvoorbeeld gradients te gebruiken. Hierdoor kwamen op leuke concepten die verder uitgewerkt kunnen worden. 
+Wij hebben individueel schetsen gemaakt. Wij zijn begonnen met het maken van digitale schetsen in figma. Wij hebben allebei onze variaties gemaakt qua design. Dit hebben wij aan elkaar laten zien en hierop ook feedback op gegeven. Doormiddel van de styleguide te volgen hebben wij gekeken welke combinaties mogelijk waren en welke niet. Wel hebben wij onze eigen draai gegeven aan het design van FDND doormiddel van andere combinaties te proberen en bijvoorbeeld gradients te gebruiken. Hierdoor kwamen op leuke concepten die verder uitgewerkt kunnen worden. Ons voornaamste reden om af te wijken van de styleguide was om te kijken met welke kleine aanpassingen wij de huisstijl wat aantrekkelijker konden maken.
 
 ### Digitale ontwerpen:
 

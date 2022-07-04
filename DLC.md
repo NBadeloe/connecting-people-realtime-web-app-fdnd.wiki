@@ -1,4 +1,4 @@
-Welcome to the connect-your-tribe-fdnd-visitekaartje wiki!
+Welcome to the connecting-people-realtime-web-app-fdnd wiki!
 
 
 ## 🔬 Analyseren 
